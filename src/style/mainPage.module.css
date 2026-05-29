@@ -1,0 +1,29 @@
+.container {
+  width: 100%;
+}
+
+/* chaque section full screen */
+.container section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-margin-top: 100px;
+}
+
+/* animation reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(80px) scale(0.98);
+  filter: blur(6px);
+  transition: all 0.9s ease;
+}
+
+/* visible state */
+.show {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}

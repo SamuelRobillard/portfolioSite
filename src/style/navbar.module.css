@@ -1,0 +1,89 @@
+.navbar {
+  width: 100%;
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  padding: 0 60px;
+
+  background: #f4f4f4;
+
+  border-bottom: 5px solid #352d87;
+
+  position: sticky;
+  top: 0;
+
+  z-index: 100;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #352d87;
+}
+
+.navlinks {
+  display: flex;
+  gap: 30px;
+  justify-items: center;
+  justify-content: center;
+  
+  list-style: none;
+
+}
+
+.navlinks button {
+  text-decoration: none;
+
+  color: white;
+  background: #5b43ff;
+
+  padding: 12px 24px;
+
+  border: 4px solid #352d87;
+
+  box-shadow: 6px 6px 0 #352d87;
+
+  font-weight: bold;
+
+  transition: 0.15s;
+}
+
+.navlinks button:hover {
+  transform: translate(3px, 3px);
+
+  box-shadow: 3px 3px 0 #352d87;
+
+  background: #f0aa00;
+}
+
+.contact-btn {
+  border: 4px solid #352d87;
+
+  background: #f0aa00;
+  color: white;
+
+  padding: 12px 24px;
+
+  font-weight: bold;
+
+  box-shadow: 6px 6px 0 #352d87;
+
+  cursor: pointer;
+
+  transition: 0.15s;
+}
+
+.contact-btn:hover {
+  transform: translate(3px, 3px);
+
+  box-shadow: 3px 3px 0 #352d87;
+}
+
+.magnetic {
+  transition: transform 0.15s ease;
+  will-change: transform;
+
+}
